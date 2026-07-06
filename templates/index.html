@@ -1,0 +1,478 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniMyntra</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        <img src="{% static 'images/logo.png' %}" alt="Logo">
+    </div>
+
+    <ul class="menu">
+        <li><a href="#">MEN</a></li>
+        <li><a href="#">WOMEN</a></li>
+        <li><a href="#">KIDS</a></li>
+        <li><a href="#">BEAUTY</a></li>
+        <li><a href="#">HOME</a></li>
+    </ul>
+
+    <div class="search">
+        <i class="bi bi-search"></i>
+        <input type="text" placeholder="Search for products, brands and more">
+    </div>
+
+    <div class="icons">
+        <div>
+            <i class="bi bi-person"></i>
+            <p>Profile</p>
+        </div>
+
+        <div>
+            <i class="bi bi-heart"></i>
+            <p>Wishlist</p>
+        </div>
+
+        <div>
+            <i class="bi bi-bag"></i>
+            <p>Bag</p>
+        </div>
+    </div>
+
+</nav>
+
+<section class="hero-slider">
+
+    <div class="slides">
+
+        <img src="{% static 'images/banner1.jpg' %}" class="slide active">
+        <img src="{% static 'images/banner2.jpg' %}" class="slide">
+        <img src="{% static 'images/banner3.jpg' %}" class="slide">
+        <img src="{% static 'images/banner4.jpg' %}" class="slide">
+        <img src="{% static 'images/banner5.jpg' %}" class="slide">
+
+
+    </div>
+
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+
+    <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+    </div>
+
+</section>
+
+<!-- Men's Section -->
+
+<section class="category">
+
+    <h2>Men's Collection</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="{% static 'images/mens/shirt.jpg' %}">
+            <h3>Shirts</h3>
+            <p>From ₹799</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/mens/pants.jpg' %}">
+            <h3>Pants</h3>
+            <p>From ₹999</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/mens/jacket.jpg' %}">
+            <h3>Jackets</h3>
+            <p>40% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/mens/shoes.jpg' %}">
+            <h3>Shoes</h3>
+            <p>Min 50% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/mens/perfume.jpg' %}">
+            <h3>Perfume</h3>
+            <p>Under ₹499</p>
+            <button>Shop Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= Women Section ================= -->
+
+<section class="category">
+
+    <h2>Women's Collection</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="{% static 'images/women/dresses.jpg' %}">
+            <h3>Dresses</h3>
+            <p>From ₹999</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/women/tops.jpg' %}">
+            <h3>Tops</h3>
+            <p>Up to 50% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/women/jeans.jpg' %}">
+            <h3>Jeans</h3>
+            <p>From ₹1299</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/women/shoes.jpg' %}">
+            <h3>Shoes</h3>
+            <p>Min 50% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/women/handbags.jpg' %}">
+            <h3>Handbags</h3>
+            <p>From ₹799</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/women/watches.jpg' %}">
+            <h3>Watches</h3>
+            <p>40% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/women/perfumes.jpg' %}">
+            <h3>Perfumes</h3>
+            <p>Under ₹499</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/women/ethnic.jpg' %}">
+            <h3>Ethnic Wear</h3>
+            <p>Flat 60% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="category">
+
+    <h2>Beauty Collection</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="{% static 'images/beauty/lipstick.jpg' %}">
+            <h3>Lipsticks</h3>
+            <p>From ₹299</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/beauty/skincare.jpg' %}">
+            <h3>Skincare</h3>
+            <p>Up to 50% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/beauty/foundation.jpg' %}">
+            <h3>Foundation</h3>
+            <p>From ₹599</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/beauty/perfume.jpg' %}">
+            <h3>Perfumes</h3>
+            <p>Min 40% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/beauty/facewash.jpg' %}">
+            <h3>Face Wash</h3>
+            <p>From ₹199</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/beauty/serum.jpg' %}">
+            <h3>Serums</h3>
+            <p>Up to 45% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/beauty/shampoo.jpg' %}">
+            <h3>Shampoo</h3>
+            <p>From ₹249</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/beauty/makeupkit.jpg' %}">
+            <h3>Makeup Kits</h3>
+            <p>Flat 60% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="category">
+
+    <h2>Home & Living</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="{% static 'images/home/bedsheets.jpg' %}">
+            <h3>Bedsheets</h3>
+            <p>From ₹699</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/home/curtains.jpg' %}">
+            <h3>Curtains</h3>
+            <p>Up to 50% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/home/cushions.jpg' %}">
+            <h3>Cushions</h3>
+            <p>From ₹399</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/home/lamps.jpg' %}">
+            <h3>Lamps</h3>
+            <p>Min 40% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/home/wallart.jpg' %}">
+            <h3>Wall Art</h3>
+            <p>From ₹599</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/home/storage.jpg' %}">
+            <h3>Storage</h3>
+            <p>Up to 45% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/home/dining.jpg' %}">
+            <h3>Dining</h3>
+            <p>From ₹999</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/home/decor.jpg' %}">
+            <h3>Home Decor</h3>
+            <p>Flat 60% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="category">
+
+    <h2>Kids Collection</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="{% static 'images/kids/boys.jpg' %}">
+            <h3>Boys Clothing</h3>
+            <p>From ₹499</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/kids/girls.jpg' %}">
+            <h3>Girls Clothing</h3>
+            <p>Up to 50% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/kids/baby.jpg' %}">
+            <h3>Baby Wear</h3>
+            <p>From ₹399</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/kids/shoes.jpg' %}">
+            <h3>Kids Shoes</h3>
+            <p>Min 40% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/kids/toys.jpg' %}">
+            <h3>Toys</h3>
+            <p>From ₹299</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/kids/bags.jpg' %}">
+            <h3>School Bags</h3>
+            <p>Up to 45% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/kids/watches.jpg' %}">
+            <h3>Kids Watches</h3>
+            <p>From ₹699</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/kids/accessories.jpg' %}">
+            <h3>Accessories</h3>
+            <p>Flat 60% OFF</p>
+            <button>Shop Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="category">
+
+    <h2>Featured Brands</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="{% static 'images/brands/nike.jpg' %}">
+            <h3>Nike</h3>
+            <p>Sports Collection</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/brands/adidas.jpg' %}">
+            <h3>Adidas</h3>
+            <p>Latest Fashion</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/brands/puma.jpg' %}">
+            <h3>Puma</h3>
+            <p>Trending Styles</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="{% static 'images/brands/levis.jpg' %}">
+            <h3>Levi's</h3>
+            <p>Denim Collection</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+</section>
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <h3>MiniMyntra</h3>
+            <p>Your one-stop destination for fashion, beauty, and lifestyle products.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <a href="#">Home</a>
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">Beauty</a>
+            <a href="#">Kids</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Customer Support</h3>
+            <a href="#">Contact Us</a>
+            <a href="#">FAQs</a>
+            <a href="#">Returns</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <p>📘 Facebook</p>
+            <p>📷 Instagram</p>
+            <p>🐦 Twitter</p>
+            <p>▶ YouTube</p>
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+        © 2026 MiniMyntra. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="{% static 'js/script.js' %}"></script>
+
+</body>
+</html>
