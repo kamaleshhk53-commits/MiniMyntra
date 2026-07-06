@@ -37,7 +37,11 @@ python manage.py runserver
 
 ## 📸 Screenshots
 
-(Add screenshots here later)
+### Home Page
+![Home](screenshots/home.png)
+
+### Men's Collection
+![Men](screenshots/men.png)
 
 ## 👨‍💻 Author
 
